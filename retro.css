@@ -198,7 +198,7 @@ p { margin: 0 0 11px; }
   overflow: hidden;
   color: #fff;
   background-color: #11191d;
-  background-image: linear-gradient(90deg, rgba(11,17,20,.98) 0%, rgba(11,17,20,.88) 39%, rgba(11,17,20,.22) 78%, rgba(11,17,20,.1) 100%), url("interesne.png");
+  background-image: linear-gradient(90deg, rgba(11,17,20,.98) 0%, rgba(11,17,20,.88) 39%, rgba(11,17,20,.22) 78%, rgba(11,17,20,.1) 100%), url("chlogo.png");
   background-position: center, 60% 45%;
   background-size: cover;
   border: 1px solid #1d2528;
@@ -295,7 +295,7 @@ p { margin: 0 0 11px; }
   .main-nav a { min-width: 30%; padding: 7px 5px; font-size: 10px; }
   h1 { font-size: 24px; }
   .hero-copy { width: 100%; }
-  .hero-feature { background-image: linear-gradient(90deg, rgba(11,17,20,.95), rgba(11,17,20,.72)), url("interesne.png"); }
+  .hero-feature { background-image: linear-gradient(90deg, rgba(11,17,20,.95), rgba(11,17,20,.72)), url("chlogo.png"); }
   .project-row { grid-template-columns: 1fr; }
   .project-icon { min-height: 55px; }
 }
