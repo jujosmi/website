@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "release": "1.0.1-rc5",
+  "generatedBy": "jujosmi-web/scripts/export-production.mjs",
+  "canonicalOrigin": "https://jujosmi.com",
+  "fileCount": 14,
+  "totalBytes": 1503248,
+  "manifestSelfExcluded": true,
+  "files": [
+    {
+      "path": "assets/favicon.png",
+      "size": 15033,
+      "sha256": "68cd0342b25400bdf743824567bc1f37d107a7d99ba28b4cabb55d3398fa6530"
+    },
+    {
+      "path": "assets/jujosmi-logo.png",
+      "size": 791298,
+      "sha256": "82c8eb1e42ade43a361fe889a595fb07a14588d104df5913de7ce053955e5f44"
+    },
+    {
+      "path": "assets/jujosmi-social.png",
+      "size": 604390,
+      "sha256": "0e23b8d8c530df448cbb4253f91eef68f519037cfdb95005b7bd363adb000e26"
+    },
+    {
+      "path": "index.html",
+      "size": 11411,
+      "sha256": "3f25861afd1ede8cc1d192aced3a25357305ffe4790ce61d329157d3210d129d"
+    },
+    {
+      "path": "robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "src/app.mjs",
+      "size": 14087,
+      "sha256": "5fd5fdb7f3121105a72c0d2f006623bbc38ff2bf853894f2a3d989d061cd2dda"
+    },
+    {
+      "path": "src/compact-model.mjs",
+      "size": 1088,
+      "sha256": "b6433b1ec68c44d3a1f6c3af9f9884f4ad91d2ee1fdf25b6668455f5b15be1ab"
+    },
+    {
+      "path": "src/compass-model.mjs",
+      "size": 1441,
+      "sha256": "90496cf83f1a3d78052d6f6fac6cb3b8f62cb232da403ce18a3f1474e293662f"
+    },
+    {
+      "path": "src/navigation-geometry.mjs",
+      "size": 828,
+      "sha256": "2be088207c588149722fb975594af74a5f47f5f532954fe01a346977e1bbe2be"
+    },
+    {
+      "path": "src/portfolio-model.mjs",
+      "size": 599,
+      "sha256": "f982e59425cbc94597f1923244754f8e9ea3c87f9d656a3ad813a1413f598547"
+    },
+    {
+      "path": "src/product-assets.mjs",
+      "size": 1067,
+      "sha256": "88e89362487997e3a889382035564b755ff6c43fe4f2fcb91eb7b84e5a308cfe"
+    },
+    {
+      "path": "src/projects.js",
+      "size": 2448,
+      "sha256": "3abf4292171e7a25fabc4476ba69a137f7d67e042563f641b78f2ff54450f6f7"
+    },
+    {
+      "path": "src/section-presentation.mjs",
+      "size": 303,
+      "sha256": "65336616c8f0170dcdc181ee77c302e5bb7bc439023b95ebfee58f1b27f8aae4"
+    },
+    {
+      "path": "styles.css",
+      "size": 59232,
+      "sha256": "2691fa454182da323628f1a713f1c6794d56ef1535f881ff05deda88c416ec75"
+    }
+  ]
+}
